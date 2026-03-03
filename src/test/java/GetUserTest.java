@@ -8,9 +8,6 @@ import static org.hamcrest.Matchers.*;
 
 public class GetUserTest extends BaseTest {
 
-    // ==============================
-    // POSTS TESTS
-    // ==============================
 
     @Test(priority = 1)
     public void getAllPosts() {
@@ -123,10 +120,6 @@ public class GetUserTest extends BaseTest {
                 .statusCode(200);
     }
 
-    // ==============================
-    // USERS TESTS
-    // ==============================
-
     @Test(priority = 8)
     public void getAllUsers() {
 
@@ -154,10 +147,6 @@ public class GetUserTest extends BaseTest {
                 .body("address.geo.lat", notNullValue());
     }
 
-    // ==============================
-    // TODOS TESTS
-    // ==============================
-
     @Test(priority = 10)
     public void getTodosByUserId() {
 
@@ -170,10 +159,6 @@ public class GetUserTest extends BaseTest {
                 .statusCode(200)
                 .body("userId", everyItem(equalTo(1)));
     }
-
-    // ==============================
-    // COMMENTS TESTS
-    // ==============================
 
     @Test(priority = 11)
     public void getCommentsByPostId() {
